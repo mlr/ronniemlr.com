@@ -16,7 +16,7 @@ task :deploy do
   sh "bundle exec jekyll build"
 
   puts "Deploying website"
-  sh "aws s3 sync _site s3://ronniemlr.com --delete --region us-west-2"
+  sh "aws s3 sync _site s3://ronniemlr.com --delete --region us-west-2 --cache-control 'public, max-age=0, must-revalidate'"
   sh "aws cloudfront create-invalidation --distribution-id #{ENV.fetch('CLOUD_FRONT_ID')} --paths '/*'"
 
   puts "Website deployed"
