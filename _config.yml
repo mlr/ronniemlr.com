@@ -23,7 +23,6 @@ exclude:
   - Gemfile.lock
   - Rakefile
   - README.md
-  - s3_website.yml
   - Profile.pdf
   - node_modules
   - vendor
