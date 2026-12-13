@@ -8,7 +8,6 @@
 
   <nav class="site-nav" aria-label="Main">
     <ul>
-      <li><a href="/"{% if is_home %} aria-current="page"{% elsif page.layout == "blog" %} class="is-active"{% endif %}>notes</a></li>
       <li><a href="/work/"{% if page.url contains '/work/' %} aria-current="page"{% endif %}>work</a></li>
       <li><a href="/resume/"{% if page.url contains '/resume/' %} aria-current="page"{% endif %}>resume</a></li>
     </ul>

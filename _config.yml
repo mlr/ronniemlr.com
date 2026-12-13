@@ -1,7 +1,7 @@
 title: Ronnie Miller
 tagline: Product-minded software engineer
 url: https://ronniemiller.com
-description: Ronnie Miller is a product-minded software engineer, Partner and CTO of KABI Automotive, and founder of BuildTestRun. Notes on Rails, AWS, and AI agents.
+description: Ronnie Miller is a product-minded software engineer, Partner and CTO of KABI Automotive, and founder of BuildTestRun. He builds SaaS products and runs engineering with AI agents.
 consulting_url: https://buildtest.run
 # Default image for link previews. Posts with an `image:` use their own.
 og_image: /images/og/default.png
@@ -16,11 +16,8 @@ author:
   uri: https://ronniemiller.com
 permalink: pretty
 redirects: yes
-feed:
-  path: atom.xml
 plugins:
   - jekyll-emoji
-  - jekyll-feed
 exclude:
   - Gemfile
   - Gemfile.lock

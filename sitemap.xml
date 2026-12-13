@@ -5,7 +5,7 @@ layout: null
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>{{ "/" | absolute_url }}</loc>
-    <lastmod>{{ site.posts.first.date | date_to_xmlschema }}</lastmod>
+    <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
   </url>
   <url>
     <loc>{{ "/work/" | absolute_url }}</loc>
@@ -13,10 +13,4 @@ layout: null
   <url>
     <loc>{{ "/resume/" | absolute_url }}</loc>
   </url>
-{%- for post in site.posts %}
-  <url>
-    <loc>{{ post.url | absolute_url }}</loc>
-    <lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod>
-  </url>
-{%- endfor %}
 </urlset>
