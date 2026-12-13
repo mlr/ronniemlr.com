@@ -1,9 +1,11 @@
 # Source: LinkedIn profile export (October 2026). The resume page renders this file.
 
 summary: >-
-  Web and software developer with over 15 years of experience crafting online
-  experiences. I have worked in a broad range of problem domains, from automotive
-  operations to usage-based billing platforms.
+  Product-minded software engineer and CTO with more than 15 years of experience
+  building SaaS products and the infrastructure that runs them. At KABI Automotive
+  I lead engineering and own the platform, cloud infrastructure, and security behind
+  dealership service operations. I also run BuildTestRun, an AI engineering practice,
+  and build SettleDue.
 
 contact:
   - label: github.com/mlr
@@ -102,8 +104,6 @@ details:
   - label: Education
     value: California State University, Chico
     note: B.S. in Computer Information Systems, Business Administration, 2008&ndash;2012
-  - label: Skills
-    value: Ruby, Ruby on Rails, Amazon Web Services (AWS)
   - label: Certification
     value: Private Pilot License (ASEL)
     note: U.S. Federal Aviation Administration, 2017
